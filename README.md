@@ -17,6 +17,10 @@
 
 ---
 
+## Interactive portrait
+
+Explore the [interactive particle portrait](https://nishant-particle-portrait.vercel.app) — a transparent portrait rendered as responsive particles. Move your pointer across it to disperse and reform the image.
+
 ## Hello, I'm Nishant
 
 I'm a Computer Science and Engineering student at **Newton School of Technology**, specializing in **Artificial Intelligence and Machine Learning**.
