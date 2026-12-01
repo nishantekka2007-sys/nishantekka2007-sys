@@ -25,6 +25,20 @@
   <path d="M1080 242c-4-34 2-61 20-84M1096 214c-20-5-28-17-31-31M1098 201c17-7 26-19 29-34M1088 228c-15-1-26-9-33-21"/>
   <path d="M1142 268c-3-24 4-42 17-58M1154 247c-13-3-20-11-22-21M1156 238c12-5 18-13 20-24"/>
 </g>
+<!-- Slow, quiet fireflies drifting over the landscape -->
+<g fill="#B78F70">
+  <circle cx="790" cy="102" r="2.2"><animate attributeName="cy" values="102;88;102" dur="8s" repeatCount="indefinite"/></circle>
+  <circle cx="850" cy="156" r="1.7" opacity=".7"><animate attributeName="cx" values="850;878;850" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values=".3;.85;.3" dur="6s" repeatCount="indefinite"/></circle>
+  <circle cx="930" cy="72" r="2"><animate attributeName="cy" values="72;61;72" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cx="1090" cy="142" r="1.8"><animate attributeName="cx" values="1090;1075;1090" dur="9s" repeatCount="indefinite"/></circle>
+  <circle cx="740" cy="190" r="1.5" opacity=".65"><animate attributeName="cy" values="190;177;190" dur="10s" repeatCount="indefinite"/></circle>
+</g>
+<g fill="#8CA58E">
+  <circle cx="820" cy="64" r="1.7"><animate attributeName="opacity" values=".25;.9;.25" dur="5s" repeatCount="indefinite"/></circle>
+  <circle cx="970" cy="180" r="1.6"><animate attributeName="cy" values="180;166;180" dur="8s" repeatCount="indefinite"/></circle>
+  <circle cx="1135" cy="108" r="2"><animate attributeName="opacity" values=".2;.8;.2" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cx="885" cy="220" r="1.5"><animate attributeName="cx" values="885;902;885" dur="12s" repeatCount="indefinite"/></circle>
+</g>
 <text x="76" y="84" fill="#7D947D" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="4">A PERSONAL SPACE ON THE INTERNET</text>
 <text x="72" y="174" fill="#35483D" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="bold" letter-spacing="-2">Nishant Ekka</text>
 <text x="78" y="220" fill="#68776A" font-family="Arial, Helvetica, sans-serif" font-size="22">Computer Science  ·  AI &amp; Machine Learning  ·  Creative Technology</text>
