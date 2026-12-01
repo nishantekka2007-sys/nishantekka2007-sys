@@ -101,6 +101,10 @@ A few things I'm building, exploring, and learning from.
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/main/assets/activity-motion.svg" width="100%" alt="Animated path illustrating build, learn, refine, and repeat" />
+
+<br/><br/>
+
 <img src="https://github-readme-stats.vercel.app/api?username=nishantekka2007-sys&show_icons=true&hide_border=true&bg_color=fffdf8&title_color=526b5d&text_color=68736b&icon_color=c58b68&include_all_commits=true" height="165" alt="GitHub statistics" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishantekka2007-sys&layout=compact&hide_border=true&bg_color=fffdf8&title_color=526b5d&text_color=68736b" height="165" alt="Most used languages" />
 
