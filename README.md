@@ -101,16 +101,11 @@ A few things I'm building, exploring, and learning from.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nishantekka2007-sys&show_icons=true&hide_border=true&bg_color=fffdf8&title_color=526b5d&text_color=68736b&icon_color=c58b68&include_all_commits=true" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishantekka2007-sys&layout=compact&hide_border=true&bg_color=fffdf8&title_color=526b5d&text_color=68736b" height="165" alt="Most used languages" />
-
-<br/><br/>
-
 <img src="https://streak-stats.demolab.com/?user=nishantekka2007-sys&theme=default_repocard&hide_border=true" width="70%" alt="GitHub contribution streak" />
 
 <br/><br/>
 
-<em>Small commits, steady progress. My live contribution calendar is just below this introduction on my GitHub profile.</em>
+<em>My contribution calendar lives on this profile — every square marks a little part of the journey.</em>
 
 <br/>
 
