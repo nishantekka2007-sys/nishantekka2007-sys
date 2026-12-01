@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f1eb">
+<meta name="description" content="Nishant Ekka — developer, builder and curious mind. An interactive particle portrait.">
+<title>Nishant Ekka — Selected presence</title>
+<style>
+:root{--paper:#f4f1eb;--ink:#20221f;--muted:#777970;--line:rgba(32,34,31,.15);--accent:#a64f37;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.page{max-width:1440px;margin:auto;padding:26px clamp(20px,5vw,76px) 32px}
+.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px;font-size:11px;letter-spacing:.14em;text-transform:uppercase}.mark{font-family:var(--serif);font-size:19px;letter-spacing:-.04em;text-transform:none}.top-right{display:flex;gap:28px;color:var(--muted)}
+.hero{min-height:calc(100svh - 88px);display:grid;grid-template-columns:minmax(280px,.9fr) minmax(420px,1.1fr);align-items:center;gap:4vw;padding:38px 0 26px;position:relative}
+.kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 26px}.intro h1{font:clamp(64px,9.4vw,142px)/.84 var(--serif);font-weight:400;letter-spacing:-.075em;margin:0 0 34px}.intro h1 span{display:block;font-style:italic;margin-left:.55em}.intro-copy{max-width:360px;font-size:14px;line-height:1.8;color:#666960}.meta{display:flex;gap:28px;margin-top:44px;padding-top:18px;border-top:1px solid var(--line);max-width:380px}.meta div{display:grid;gap:7px}.meta b{font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:500}.meta small{font-size:11px;color:var(--muted)}
+.portrait-stage{position:relative;min-height:min(70vh,690px);display:grid;place-items:center;isolation:isolate}
+.portrait-stage:before{content:"";position:absolute;width:min(82%,520px);aspect-ratio:1;border:1px solid var(--line);border-radius:50%;z-index:-1;opacity:.7}
+.portrait-stage:after{content:"";position:absolute;width:min(68%,430px);aspect-ratio:1;border:1px solid var(--line);border-radius:50%;z-index:-1;opacity:.5;transform:rotate(23deg) scaleY(.74)}
+#portrait{width:min(100%,600px);height:min(70vh,690px);display:block;overflow:visible;touch-action:pan-y}
+#portrait img{display:none}.hint{position:absolute;bottom:4%;right:3%;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.index-note{position:absolute;top:8%;right:2%;font:italic 14px var(--serif);color:var(--muted);transform:rotate(7deg)}
+.bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:18px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.bottom a{color:var(--ink);border-bottom:1px solid var(--accent);padding-bottom:4px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:0;padding-top:60px}.intro{position:relative;z-index:2}.intro h1{font-size:clamp(68px,17vw,112px)}.intro-copy{max-width:320px}.meta{margin-top:26px}.portrait-stage{min-height:480px;margin-top:-24px}#portrait{height:520px}.hint{bottom:2%}.index-note{top:2%}}
+@media(max-width:480px){.page{padding:18px 18px 24px}.top-right{gap:14px}.top{font-size:9px}.mark{font-size:17px}.portrait-stage{min-height:390px}#portrait{height:420px}.bottom{font-size:8px;letter-spacing:.08em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="page">
+<header class="top"><a class="mark" href="https://github.com/nishantekka2007-sys">NE.</a><div class="top-right"><span>Independent developer</span><a href="https://github.com/nishantekka2007-sys">GitHub ↗</a></div></header>
+<section class="hero">
+<div class="intro"><p class="kicker">A little bit of everything · 2026</p><h1>Nishant<span>Ekka.</span></h1><p class="intro-copy">I build things at the intersection of code, curiosity and imagination. Interested in thoughtful interfaces, useful technology and the details that make a product feel alive.</p><div class="meta"><div><b>Currently</b><small>Learning by building</small></div><div><b>Focus</b><small>AI · Web · Experiments</small></div></div></div>
+<div class="portrait-stage"><span class="index-note">A study in pixels & presence</span><canvas id="portrait" aria-label="Interactive particle portrait. Move your pointer or touch the portrait to disperse and reform the particles."></canvas><span class="hint">Move to interact ↗</span></div>
+</section>
+<footer class="bottom"><span>Made with intent, not templates.</span><a href="https://github.com/nishantekka2007-sys">Explore my work ↗</a><span>India · 2026</span></footer>
+</main>
+<script>
+(()=>{const canvas=document.getElementById('portrait'),ctx=canvas.getContext('2d',{alpha:true}),img=new Image();img.src='assets/portrait.webp';let particles=[],w=0,h=0,dpr=1,pointer={x:-9999,y:-9999,active:false},raf=0,ready=false;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function resize(){const r=canvas.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,2);w=r.width;h=r.height;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);if(ready)seed();draw()}
+function seed(){const off=document.createElement('canvas'),o=off.getContext('2d',{willReadFrequently:true});const scale=Math.min((w*.88)/img.width,(h*.92)/img.height);const iw=img.width*scale,ih=img.height*scale;off.width=img.width;off.height=img.height;o.drawImage(img,0,0);const data=o.getImageData(0,0,img.width,img.height).data;particles=[];const step=2;for(let y=0;y<img.height;y+=step)for(let x=0;x<img.width;x+=step){const i=(y*img.width+x)*4,a=data[i+3];if(a<80)continue;const px=(w-iw)/2+x*scale,py=(h-ih)/2+y*scale;particles.push({x:px,y:py,ox:px,oy:py,vx:0,vy:0,r:Math.random()*.65+.65,c:'rgba('+data[i]+','+data[i+1]+','+data[i+2]+','+(a/255*.94)+')'})}}
+function draw(){ctx.clearRect(0,0,w,h);if(!ready){ctx.fillStyle='rgba(32,34,31,.42)';ctx.font='11px Arial';ctx.textAlign='center';ctx.fillText('Portrait loading…',w/2,h/2);return}for(const p of particles){if(!reduced){const dx=p.x-pointer.x,dy=p.y-pointer.y,dist=Math.hypot(dx,dy),radius=105;if(pointer.active&&dist<radius){const force=(1-dist/radius)*2.8;p.vx+=(dx/(dist||1))*force;p.vy+=(dy/(dist||1))*force}p.vx+=(p.ox-p.x)*.035;p.vy+=(p.oy-p.y)*.035;p.vx*=.84;p.vy*=.84;p.x+=p.vx;p.y+=p.vy}ctx.fillStyle=p.c;ctx.fillRect(p.x,p.y,p.r,p.r)}}function tick(){draw();if(!reduced)raf=requestAnimationFrame(tick)}
+function move(e){const r=canvas.getBoundingClientRect();pointer.x=e.clientX-r.left;pointer.y=e.clientY-r.top;pointer.active=true;if(reduced)draw()}function leave(){pointer.active=false}
+img.onload=()=>{ready=true;resize();cancelAnimationFrame(raf);tick()};img.onerror=()=>{ctx.clearRect(0,0,w,h);ctx.fillStyle='#a64f37';ctx.textAlign='center';ctx.font='12px Arial';ctx.fillText('Portrait asset unavailable',w/2,h/2)};canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerleave',leave);canvas.addEventListener('pointerdown',move);window.addEventListener('resize',resize);resize();
+})();
+</script>
+</body></html>
