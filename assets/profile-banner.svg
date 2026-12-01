@@ -1,0 +1,22 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#07111F"/><stop offset=".55" stop-color="#101A35"/><stop offset="1" stop-color="#1B1240"/></linearGradient>
+  <linearGradient id="line" x1="80" y1="60" x2="1100" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset=".55" stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/></linearGradient>
+  <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(350 0 0 210 930 70)" gradientUnits="userSpaceOnUse"><stop stop-color="#6366F1" stop-opacity=".3"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" stroke="#94A3B8" stroke-opacity=".10"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+<rect width="1200" height="360" rx="26" fill="url(#glow)"/>
+<path d="M0 292C180 245 290 330 470 276C640 225 740 255 890 192C1020 137 1080 155 1200 92" stroke="url(#line)" stroke-opacity=".42" stroke-width="2"/>
+<path d="M0 316C180 269 290 354 470 300C640 249 740 279 890 216C1020 161 1080 179 1200 116" stroke="url(#line)" stroke-opacity=".16" stroke-width="1"/>
+<g fill="#67E8F9" fill-opacity=".7"><circle cx="1000" cy="70" r="2"/><circle cx="1080" cy="118" r="2"/><circle cx="930" cy="158" r="1.5"/><circle cx="1130" cy="54" r="1.5"/><circle cx="840" cy="92" r="1.5"/></g>
+<g stroke="#67E8F9" stroke-opacity=".35"><path d="M930 40V95M902 67H958"/><path d="M1080 180V224M1058 202H1102"/></g>
+<text x="76" y="88" fill="#67E8F9" font-family="monospace" font-size="15" letter-spacing="4">DEVELOPER PROFILE / 2026</text>
+<text x="72" y="174" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="-2">NISHANT EKKA</text>
+<text x="78" y="220" fill="#C7D2FE" font-family="Arial, Helvetica, sans-serif" font-size="22">Computer Science  ·  AI &amp; ML  ·  Software Development</text>
+<rect x="78" y="260" width="300" height="42" rx="21" fill="#0E7490" fill-opacity=".2" stroke="#22D3EE" stroke-opacity=".65"/>
+<circle cx="101" cy="281" r="5" fill="#22D3EE"/>
+<text x="118" y="286" fill="#A5F3FC" font-family="monospace" font-size="14" letter-spacing="1">BUILD  /  EXPLORE  /  CONTRIBUTE</text>
+<text x="1110" y="324" fill="#94A3B8" font-family="monospace" font-size="11" text-anchor="end">NISHANT.EXE</text>
+</svg>
