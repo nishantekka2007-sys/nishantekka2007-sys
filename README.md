@@ -1,72 +1,69 @@
-<!--
-  Nishant Ekka | GitHub profile
-  Original README backup: README.pre-redesign.md
--->
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/main/assets/profile-banner.svg" width="100%" alt="Nishant Ekka — software developer, AI and machine learning student" />
-</div>
 
-<div align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=500&size=19&duration=3000&pause=1000&color=617D6B&center=true&vCenter=true&width=720&lines=Learning+by+building.;Exploring+AI+%26+machine+learning.;Creating+things+that+feel+useful.;Curious+about+how+technology+works.">
-    <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=500&size=19&duration=3000&pause=1000&color=617D6B&center=true&vCenter=true&width=720&lines=Learning+by+building.;Exploring+AI+%26+machine+learning.;Creating+things+that+feel+useful.;Curious+about+how+technology+works." alt="A short introduction" />
-  </a>
-  <br/>
-  <a href="https://github.com/nishantekka2007-sys"><img src="https://img.shields.io/badge/GitHub-Visit%20profile-617D6B?style=flat-square&logo=github&logoColor=white" alt="GitHub profile"/></a>
-  <a href="https://www.linkedin.com/in/nishant-ekka-375220429/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-6B8FA3?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:nishantekka2007@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-C58B68?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://nishant-portfolio-git-main-nishantekka2007-6282.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-8A829B?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-</div>
+<img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/main/assets/profile-banner.svg" width="100%" alt="Nishant Ekka — a personal space on the internet" />
 
 <br/>
 
-## A little about me
+<a href="https://www.linkedin.com/in/nishant-ekka-375220429/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7895A5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:nishantekka2007@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-BB8C70?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://nishant-portfolio-git-main-nishantekka2007-6282.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-84977F?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/nishantekka2007-sys?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-9B8C9F?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 
-Hey, I'm **Nishant Ekka** — a Computer Science and Engineering student specializing in **Artificial Intelligence and Machine Learning** at Newton School of Technology.
+<br/><br/>
 
-I like understanding how things work and learning through hands-on projects. My interests move between software development, AI, cybersecurity and robotics. I also enjoy photography, football and basketball.
+<em>Learning by building · Curious by nature · Always a work in progress</em>
 
-- Building web applications, backend systems and small experiments
-- Exploring AI, machine learning and intelligent tools
-- Learning about cybersecurity, ethical hacking, Linux and developer tools
-- Interested in open-source collaboration and practical problem-solving
-- Always looking for something new to learn and build
-
-*Still learning, still experimenting, and enjoying the process.*
-
----
-
-## Things I've been building
-
-<div align="center">
-  <a href="https://github.com/nishantekka2007-sys/Nova">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nishantekka2007-sys&repo=Nova&bg_color=fffdf8&title_color=526b5d&text_color=68736b&icon_color=c58b68&border_color=e9e4d9&hide_border=true" alt="NOVA project card"/>
-  </a>
-  <a href="https://github.com/nishantekka2007-sys/PHOTON">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nishantekka2007-sys&repo=PHOTON&bg_color=fffdf8&title_color=526b5d&text_color=68736b&icon_color=c58b68&border_color=e9e4d9&hide_border=true" alt="PHOTON project card"/>
-  </a>
-  <a href="https://github.com/nishantekka2007-sys/minigit">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nishantekka2007-sys&repo=minigit&bg_color=fffdf8&title_color=526b5d&text_color=68736b&icon_color=c58b68&border_color=e9e4d9&hide_border=true" alt="MiniGit project card"/>
-  </a>
-  <a href="https://github.com/nishantekka2007-sys/voicekhata-hackday">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nishantekka2007-sys&repo=voicekhata-hackday&bg_color=fffdf8&title_color=526b5d&text_color=68736b&icon_color=c58b68&border_color=e9e4d9&hide_border=true" alt="VoiceKhata project card"/>
-  </a>
-</div>
-
-| Project | A quick note |
-|:--|:--|
-| [NOVA](https://github.com/nishantekka2007-sys/Nova) | A personal AI workspace exploring local-first use, chat and voice interaction |
-| [PHOTON](https://github.com/nishantekka2007-sys/PHOTON) | A photography and media workspace for organizing and exploring photos and videos |
-| [MiniGit](https://github.com/nishantekka2007-sys/minigit) | A Python project exploring Git internals and objects |
-| [VoiceKhata](https://github.com/nishantekka2007-sys/voicekhata-hackday) | A voice-first digital ledger concept for small vendors |
-
-<div align="center">
-  <a href="https://github.com/nishantekka2007-sys?tab=repositories">More projects and experiments →</a>
 </div>
 
 ---
 
-## My toolkit
+## Hello, I'm Nishant
+
+I'm a Computer Science and Engineering student at **Newton School of Technology**, specializing in **Artificial Intelligence and Machine Learning**.
+
+I enjoy learning how technology works by taking ideas apart, experimenting, and building things myself. My interests include software development, AI, cybersecurity, robotics, and creative technology. Outside code, I enjoy photography, football, and basketball.
+
+- Currently learning, experimenting, and improving through hands-on projects
+- Interested in practical AI, web development, backend systems, and cybersecurity
+- Enjoy collaborating, contributing to open source, and documenting what I learn
+- I believe a project can be valuable even while it is unfinished
+
+---
+
+## Projects & experiments
+
+These are selected projects from my repositories. Some are active experiments, some are learning projects, and some are paused or have a limited demo. **They are not all finished products** — I keep them here as part of my learning journey.
+
+<div align="center">
+
+<a href="https://github.com/nishantekka2007-sys/Nova"><img src="https://img.shields.io/badge/NOVA-Personal%20AI%20workspace-7895A5?style=flat-square" alt="NOVA" /></a>
+<a href="https://github.com/nishantekka2007-sys/PHOTON"><img src="https://img.shields.io/badge/PHOTON-Media%20workspace-84977F?style=flat-square" alt="PHOTON" /></a>
+<a href="https://github.com/nishantekka2007-sys/dayverse"><img src="https://img.shields.io/badge/DAYVERSE-Creative%20universe-BB8C70?style=flat-square" alt="DAYVERSE" /></a>
+<a href="https://github.com/nishantekka2007-sys/MONOLITH"><img src="https://img.shields.io/badge/MONOLITH-LLM%20playground-9B8C9F?style=flat-square" alt="MONOLITH" /></a>
+
+</div>
+
+| Project | What I'm exploring | Project stage |
+|:--|:--|:--|
+| [NOVA](https://github.com/nishantekka2007-sys/Nova) | A personal AI workspace with chat, browser-local memory, voice input/output, and configurable AI connections | **Ongoing** — current app works; larger companion roadmap remains unbuilt |
+| [PHOTON](https://github.com/nishantekka2007-sys/PHOTON) | A photography workspace for organizing, exploring, and managing photos and videos | **In development** |
+| [DAYVERSE](https://github.com/nishantekka2007-sys/dayverse) | An evolving interactive universe with playful worlds, creative tools, and browser-local progression | **Evolving project** |
+| [MONOLITH](https://github.com/nishantekka2007-sys/MONOLITH) | A browser-based LLM playground where visitors connect their own Groq API key | **Experiment** |
+| [MiniGit](https://github.com/nishantekka2007-sys/minigit) | Rebuilding parts of Git in Python to understand objects, trees, commits, and the staging area | **Learning / open-source project** |
+| [VoiceKhata](https://github.com/nishantekka2007-sys/voicekhata-hackday) | A voice-first ledger concept for small vendors; its demo stores data in the browser | **Hackathon project** |
+| [LLM Pipeline Explorer](https://github.com/nishantekka2007-sys/LLM-AI) | An interactive educational demo for tokenization and simple vector visualizations | **Learning project** |
+| [Campus Knowledge Hub](https://github.com/nishantekka2007-sys/campus-knowledge-hub) | A resource hub with search, bookmarks, a FastAPI backend, and SQLite | **Project / experiment** |
+| [Portfolio](https://github.com/nishantekka2007-sys/PORTFOLIO) | My academic and software engineering portfolio | **Portfolio** |
+
+<div align="center">
+
+<a href="https://github.com/nishantekka2007-sys?tab=repositories">Browse all repositories →</a>
+
+</div>
+
+---
+
+## Tools I work with
 
 **Languages**
 
@@ -78,7 +75,7 @@ I like understanding how things work and learning through hands-on projects. My 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Frameworks, backend & data**
+**Web, backend & data**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=222222)
 ![Next.js](https://img.shields.io/badge/Next.js-555555?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -96,56 +93,50 @@ I like understanding how things work and learning through hands-on projects. My 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
-![Lightroom](https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white)
 
 ---
 
-## A snapshot of GitHub
+## GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nishantekka2007-sys&show_icons=true&rank_icon=github&bg_color=fffdf8&title_color=526b5d&text_color=68736b&icon_color=c58b68&border_color=e9e4d9&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=nishantekka2007-sys&background=fffdf8&ring=8ca58e&fire=c58b68&currStreakLabel=526b5d&sideLabels=778477&currStreakNum=526b5d&sideNums=526b5d&dates=a6a99e&hide_border=true" alt="GitHub contribution streak"/>
-  <br/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishantekka2007-sys&layout=compact&bg_color=fffdf8&title_color=526b5d&text_color=68736b&border_color=e9e4d9&hide_border=true" alt="Most used languages"/>
-</div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nishantekka2007-sys&bg_color=fffdf8&color=68736b&line=8ca58e&point=c58b68&area=true&area_color=dce7dc&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-stats.vercel.app/api?username=nishantekka2007-sys&show_icons=true&hide_border=true&bg_color=fffdf8&title_color=526b5d&text_color=68736b&icon_color=c58b68&include_all_commits=true" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishantekka2007-sys&layout=compact&hide_border=true&bg_color=fffdf8&title_color=526b5d&text_color=68736b" height="165" alt="Most used languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=nishantekka2007-sys&background=fffdf8&ring=8ca58e&fire=c58b68&currStreakLabel=526b5d&sideLabels=778477&currStreakNum=526b5d&sideNums=526b5d&dates=a6a99e&hide_border=true" width="70%" alt="GitHub contribution streak" />
+
 </div>
 
 ---
 
-## Open source & milestones
+## Open source & learning
 
-I value learning in public, collaborating with others and contributing to useful projects.
+I use open source to learn from real codebases, practice collaboration, and improve my engineering habits.
 
 - [My public pull requests](https://github.com/pulls?q=is%3Apr+author%3Anishantekka2007-sys)
 - [My repositories](https://github.com/nishantekka2007-sys?tab=repositories)
 - [GitHub achievements](https://github.com/nishantekka2007-sys?tab=achievements)
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nishantekka2007-sys&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies"/>
-</div>
-
 ---
 
 ## The contribution garden
 
-A little visual record of showing up, learning and making progress.
+Every square is a little reminder to keep learning and showing up. 🌱
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" width="100%"/>
+  <img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/output/github-contribution-grid-snake.svg" alt="Animated contribution snake showing the GitHub contribution graph" width="100%" />
 </div>
 
----
-
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" alt="A little developer inspiration"/>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=nishantekka2007-sys&style=flat-square&color=8ca58e&label=VISITORS" alt="Profile visitor counter"/>
-  <br/><br/>
-  <sub>Made with curiosity, patience and a lot of commits.</sub>
-  <br/>
-  <strong>Nishant Ekka</strong>
+
+<br/>
+
+<em>Made with curiosity, patience, and a lot of small steps.</em>
+
+<br/>
+
+**Nishant Ekka**
+
 </div>
