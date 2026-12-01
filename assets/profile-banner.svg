@@ -1,48 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none">
 <defs>
-  <linearGradient id="paper" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#F8F5EC"/><stop offset=".55" stop-color="#F1F3E9"/><stop offset="1" stop-color="#F7EEE5"/>
-  </linearGradient>
-  <linearGradient id="hill" x1="670" y1="170" x2="1150" y2="350" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#C9D7C4"/><stop offset="1" stop-color="#AFC4B0"/>
-  </linearGradient>
-  <linearGradient id="hill2" x1="750" y1="220" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#E6D8C7"/><stop offset="1" stop-color="#D7C4B1"/>
-  </linearGradient>
-  <pattern id="grain" width="80" height="80" patternUnits="userSpaceOnUse">
-    <circle cx="8" cy="11" r=".7" fill="#7C8B79" opacity=".14"/><circle cx="53" cy="39" r=".6" fill="#A77E62" opacity=".13"/><circle cx="28" cy="67" r=".5" fill="#7C8B79" opacity=".12"/>
-  </pattern>
-  <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+  <linearGradient id="paper" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#F8F5EC"/><stop offset=".55" stop-color="#F0F2E9"/><stop offset="1" stop-color="#F6EDE4"/></linearGradient>
+  <radialGradient id="mist"><stop stop-color="#D8C1A9" stop-opacity=".55"/><stop offset="1" stop-color="#D8C1A9" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sage"><stop stop-color="#B8CBB4" stop-opacity=".5"/><stop offset="1" stop-color="#B8CBB4" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ribbon" x1="680" y1="50" x2="1130" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#C58B68"/><stop offset=".5" stop-color="#8FA58F"/><stop offset="1" stop-color="#D1B49A"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+  <pattern id="grain" width="74" height="74" patternUnits="userSpaceOnUse"><circle cx="8" cy="11" r=".7" fill="#7C8B79" opacity=".13"/><circle cx="53" cy="39" r=".6" fill="#A77E62" opacity=".12"/><circle cx="28" cy="67" r=".5" fill="#7C8B79" opacity=".12"/></pattern>
 </defs>
-<rect width="1200" height="360" rx="24" fill="url(#paper)"/>
-<rect width="1200" height="360" rx="24" fill="url(#grain)"/>
-<circle cx="1000" cy="100" r="70" fill="#E8CBAE" opacity=".55" filter="url(#soft)"/>
-<circle cx="1010" cy="105" r="46" fill="#E7C7A8" opacity=".75"/>
-<path d="M640 300C760 240 820 265 920 220C1020 175 1090 206 1200 150V360H640V300Z" fill="url(#hill)" opacity=".88"/>
-<path d="M700 315C820 265 880 292 980 260C1080 228 1125 252 1200 218V360H700V315Z" fill="url(#hill2)" opacity=".95"/>
-<path d="M0 308C170 280 270 320 420 292C540 269 600 285 720 258" stroke="#A8B9A5" stroke-width="1.5" opacity=".55"/>
-<g stroke="#7F9A80" stroke-width="2" stroke-linecap="round" opacity=".55">
-  <path d="M1080 242c-4-34 2-61 20-84M1096 214c-20-5-28-17-31-31M1098 201c17-7 26-19 29-34M1088 228c-15-1-26-9-33-21"/>
-  <path d="M1142 268c-3-24 4-42 17-58M1154 247c-13-3-20-11-22-21M1156 238c12-5 18-13 20-24"/>
+<rect width="1200" height="390" rx="24" fill="url(#paper)"/><rect width="1200" height="390" rx="24" fill="url(#grain)"/>
+<circle cx="925" cy="180" r="170" fill="url(#mist)" filter="url(#blur)"/><circle cx="1060" cy="120" r="155" fill="url(#sage)" filter="url(#blur)"/>
+<!-- Organic particle field: layered orbit paths, animated beads and drifting dust -->
+<g opacity=".65" stroke="#A9BBA6" stroke-width="1" fill="none">
+ <ellipse cx="930" cy="185" rx="225" ry="105" transform="rotate(-24 930 185)"/>
+ <ellipse cx="930" cy="185" rx="190" ry="145" transform="rotate(28 930 185)" stroke="#D2B59A"/>
+ <ellipse cx="930" cy="185" rx="145" ry="205" transform="rotate(62 930 185)" stroke="#D2B59A" opacity=".65"/>
+ <path d="M680 240C765 65 935 35 1150 130S1065 310 875 330" stroke="url(#ribbon)" stroke-width="2" stroke-dasharray="3 9"/>
 </g>
-<!-- Slow, quiet fireflies drifting over the landscape -->
-<g fill="#B78F70">
-  <circle cx="790" cy="102" r="2.2"><animate attributeName="cy" values="102;88;102" dur="8s" repeatCount="indefinite"/></circle>
-  <circle cx="850" cy="156" r="1.7" opacity=".7"><animate attributeName="cx" values="850;878;850" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values=".3;.85;.3" dur="6s" repeatCount="indefinite"/></circle>
-  <circle cx="930" cy="72" r="2"><animate attributeName="cy" values="72;61;72" dur="7s" repeatCount="indefinite"/></circle>
-  <circle cx="1090" cy="142" r="1.8"><animate attributeName="cx" values="1090;1075;1090" dur="9s" repeatCount="indefinite"/></circle>
-  <circle cx="740" cy="190" r="1.5" opacity=".65"><animate attributeName="cy" values="190;177;190" dur="10s" repeatCount="indefinite"/></circle>
+<g fill="#B8896D" opacity=".8">
+ <circle r="4" fill="#B8896D"><animateMotion dur="14s" repeatCount="indefinite" path="M680 240C765 65 935 35 1150 130S1065 310 875 330"/></circle>
+ <circle r="3" fill="#8FA58F"><animateMotion dur="18s" repeatCount="indefinite" path="M875 330C1065 310 1150 130 935 35S765 65 680 240"/></circle>
+ <circle r="2.6" fill="#C58B68"><animateMotion dur="11s" repeatCount="indefinite" path="M760 90C1000 30 1140 170 1010 290S750 300 760 90"/></circle>
 </g>
-<g fill="#8CA58E">
-  <circle cx="820" cy="64" r="1.7"><animate attributeName="opacity" values=".25;.9;.25" dur="5s" repeatCount="indefinite"/></circle>
-  <circle cx="970" cy="180" r="1.6"><animate attributeName="cy" values="180;166;180" dur="8s" repeatCount="indefinite"/></circle>
-  <circle cx="1135" cy="108" r="2"><animate attributeName="opacity" values=".2;.8;.2" dur="7s" repeatCount="indefinite"/></circle>
-  <circle cx="885" cy="220" r="1.5"><animate attributeName="cx" values="885;902;885" dur="12s" repeatCount="indefinite"/></circle>
+<g fill="#8FA58F">
+ <circle cx="790" cy="88" r="3"><animate attributeName="r" values="2;5;2" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/></circle>
+ <circle cx="1080" cy="84" r="2.5"><animate attributeName="cy" values="84;70;84" dur="6s" repeatCount="indefinite"/></circle>
+ <circle cx="1120" cy="240" r="3"><animate attributeName="r" values="2;4.5;2" dur="5s" repeatCount="indefinite"/></circle>
+ <circle cx="860" cy="300" r="2.4"><animate attributeName="cx" values="860;880;860" dur="7s" repeatCount="indefinite"/></circle>
+ <circle cx="980" cy="60" r="2"><animate attributeName="opacity" values=".2;.9;.2" dur="5s" repeatCount="indefinite"/></circle>
 </g>
-<text x="76" y="84" fill="#7D947D" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="4">A PERSONAL SPACE ON THE INTERNET</text>
-<text x="72" y="174" fill="#35483D" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="bold" letter-spacing="-2">Nishant Ekka</text>
-<text x="78" y="220" fill="#68776A" font-family="Arial, Helvetica, sans-serif" font-size="22">Computer Science  ·  AI &amp; Machine Learning  ·  Creative Technology</text>
-<path d="M78 260H330" stroke="#C58B68" stroke-width="3" stroke-linecap="round"/>
-<text x="78" y="292" fill="#8A806F" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2">LEARN  ·  BUILD  ·  GROW</text>
-<text x="1120" y="326" fill="#8A9A89" font-family="Georgia, serif" font-size="13" font-style="italic" text-anchor="end">notes from my learning journey</text>
+<g fill="#C58B68">
+ <circle cx="720" cy="180" r="2.5"><animate attributeName="cy" values="180;165;180" dur="7s" repeatCount="indefinite"/></circle>
+ <circle cx="1000" cy="315" r="2.2"><animate attributeName="opacity" values=".3;1;.3" dur="4.5s" repeatCount="indefinite"/></circle>
+ <circle cx="1145" cy="165" r="1.8"><animate attributeName="cx" values="1145;1128;1145" dur="8s" repeatCount="indefinite"/></circle>
+</g>
+<!-- Fine dust drifting across the composition -->
+<g fill="#B8A18B" opacity=".7">
+ <circle cx="745" cy="55" r="1.4"><animate attributeName="cy" values="55;75;55" dur="9s" repeatCount="indefinite"/></circle>
+ <circle cx="835" cy="230" r="1.5"><animate attributeName="cx" values="835;850;835" dur="8s" repeatCount="indefinite"/></circle>
+ <circle cx="1040" cy="220" r="1.5"><animate attributeName="cy" values="220;205;220" dur="7s" repeatCount="indefinite"/></circle>
+ <circle cx="1160" cy="75" r="1.3"><animate attributeName="opacity" values=".1;.8;.1" dur="6s" repeatCount="indefinite"/></circle>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#7D947D"><text x="76" y="83" font-size="13" letter-spacing="4">A PERSONAL SPACE ON THE INTERNET</text></g>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#35483D"><text x="72" y="177" font-size="68" font-weight="bold" letter-spacing="-2">Nishant Ekka</text></g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#68776A"><text x="78" y="224" font-size="21">Computer Science  ·  AI &amp; Machine Learning</text><text x="78" y="253" font-size="16">Creative technology, experiments &amp; things in progress.</text></g>
+<path d="M78 287H330" stroke="#C58B68" stroke-width="3" stroke-linecap="round"/>
+<text x="78" y="318" fill="#8A806F" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2">LEARN  ·  BUILD  ·  GROW</text>
+<text x="1120" y="360" fill="#8A9A89" font-family="Georgia, serif" font-size="13" font-style="italic" text-anchor="end">a little motion, every day</text>
 </svg>
