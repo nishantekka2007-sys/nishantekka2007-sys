@@ -35,7 +35,7 @@ a{color:inherit;text-decoration:none}.page{max-width:1440px;margin:auto;padding:
 <footer class="bottom"><span>Made with intent, not templates.</span><a href="https://github.com/nishantekka2007-sys">Explore my work ↗</a><span>India · 2026</span></footer>
 </main>
 <script>
-(()=>{const canvas=document.getElementById('portrait'),ctx=canvas.getContext('2d',{alpha:true}),img=new Image();img.src='../assets/portrait-small.png';let particles=[],w=0,h=0,dpr=1,pointer={x:-9999,y:-9999,active:false},raf=0,ready=false;
+(()=>{const canvas=document.getElementById('portrait'),ctx=canvas.getContext('2d',{alpha:true}),img=new Image();img.src='../assets/portrait.webp';let particles=[],w=0,h=0,dpr=1,pointer={x:-9999,y:-9999,active:false},raf=0,ready=false;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function resize(){const r=canvas.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,2);w=r.width;h=r.height;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);if(ready)seed();draw()}
 function seed(){const off=document.createElement('canvas'),o=off.getContext('2d',{willReadFrequently:true});const scale=Math.min((w*.88)/img.width,(h*.92)/img.height);const iw=img.width*scale,ih=img.height*scale;off.width=img.width;off.height=img.height;o.drawImage(img,0,0);const data=o.getImageData(0,0,img.width,img.height).data;particles=[];const step=2;for(let y=0;y<img.height;y+=step)for(let x=0;x<img.width;x+=step){const i=(y*img.width+x)*4,a=data[i+3];if(a<80)continue;const px=(w-iw)/2+x*scale,py=(h-ih)/2+y*scale;particles.push({x:px,y:py,ox:px,oy:py,vx:0,vy:0,r:Math.random()*.65+.65,c:'rgba('+data[i]+','+data[i+1]+','+data[i+2]+','+(a/255*.94)+')'})}}
