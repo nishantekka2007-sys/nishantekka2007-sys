@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate contribution snake
+      - name: Generate light and dark contribution snakes
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
