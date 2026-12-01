@@ -30,34 +30,35 @@ I enjoy learning how technology works by taking ideas apart, experimenting, and 
 
 ---
 
-## Projects & experiments
+## Selected work
 
-These are selected projects from my repositories. Some are active experiments, some are learning projects, and some are paused or have a limited demo. **They are not all finished products** — I keep them here as part of my learning journey.
+A few things I'm building, exploring, and learning from.
 
-<div align="center">
+| / | Project | A small note | Stage |
+|:--:|:--|:--|:--|
+| 01 | [NOVA](https://github.com/nishantekka2007-sys/Nova) | A personal AI workspace exploring chat, memory, voice, and configurable AI connections | **Ongoing** |
+| 02 | [PHOTON](https://github.com/nishantekka2007-sys/PHOTON) | A visual workspace for exploring and organizing photos and videos | **In development** |
+| 03 | [DAYVERSE](https://github.com/nishantekka2007-sys/dayverse) | An evolving interactive universe with playful worlds and creative tools | **Evolving** |
 
-<a href="https://github.com/nishantekka2007-sys/Nova"><img src="https://img.shields.io/badge/NOVA-Personal%20AI%20workspace-7895A5?style=flat-square" alt="NOVA" /></a>
-<a href="https://github.com/nishantekka2007-sys/PHOTON"><img src="https://img.shields.io/badge/PHOTON-Media%20workspace-84977F?style=flat-square" alt="PHOTON" /></a>
-<a href="https://github.com/nishantekka2007-sys/dayverse"><img src="https://img.shields.io/badge/DAYVERSE-Creative%20universe-BB8C70?style=flat-square" alt="DAYVERSE" /></a>
-<a href="https://github.com/nishantekka2007-sys/MONOLITH"><img src="https://img.shields.io/badge/MONOLITH-LLM%20playground-9B8C9F?style=flat-square" alt="MONOLITH" /></a>
+<details>
+<summary><strong>Explore all projects & experiments</strong> · 6 more</summary>
 
-</div>
+<br/>
 
-| Project | What I'm exploring | Project stage |
+| Project | What I'm exploring | Stage |
 |:--|:--|:--|
-| [NOVA](https://github.com/nishantekka2007-sys/Nova) | A personal AI workspace with chat, browser-local memory, voice input/output, and configurable AI connections | **Ongoing** — current app works; larger companion roadmap remains unbuilt |
-| [PHOTON](https://github.com/nishantekka2007-sys/PHOTON) | A photography workspace for organizing, exploring, and managing photos and videos | **In development** |
-| [DAYVERSE](https://github.com/nishantekka2007-sys/dayverse) | An evolving interactive universe with playful worlds, creative tools, and browser-local progression | **Evolving project** |
 | [MONOLITH](https://github.com/nishantekka2007-sys/MONOLITH) | A browser-based LLM playground where visitors connect their own Groq API key | **Experiment** |
-| [MiniGit](https://github.com/nishantekka2007-sys/minigit) | Rebuilding parts of Git in Python to understand objects, trees, commits, and the staging area | **Learning / open-source project** |
-| [VoiceKhata](https://github.com/nishantekka2007-sys/voicekhata-hackday) | A voice-first ledger concept for small vendors; its demo stores data in the browser | **Hackathon project** |
-| [LLM Pipeline Explorer](https://github.com/nishantekka2007-sys/LLM-AI) | An interactive educational demo for tokenization and simple vector visualizations | **Learning project** |
-| [Campus Knowledge Hub](https://github.com/nishantekka2007-sys/campus-knowledge-hub) | A resource hub with search, bookmarks, a FastAPI backend, and SQLite | **Project / experiment** |
+| [MiniGit](https://github.com/nishantekka2007-sys/minigit) | Rebuilding parts of Git in Python to understand objects, trees, commits, and staging | **Learning / open source** |
+| [VoiceKhata](https://github.com/nishantekka2007-sys/voicekhata-hackday) | A voice-first ledger concept for small vendors; the demo stores data in the browser | **Hackathon project** |
+| [LLM Pipeline Explorer](https://github.com/nishantekka2007-sys/LLM-AI) | An educational demo for tokenization and simple vector visualizations | **Learning project** |
+| [Campus Knowledge Hub](https://github.com/nishantekka2007-sys/campus-knowledge-hub) | A resource hub with search, bookmarks, FastAPI, and SQLite | **Project / experiment** |
 | [Portfolio](https://github.com/nishantekka2007-sys/PORTFOLIO) | My academic and software engineering portfolio | **Portfolio** |
 
+</details>
+
 <div align="center">
 
-<a href="https://github.com/nishantekka2007-sys?tab=repositories">Browse all repositories →</a>
+<a href="https://github.com/nishantekka2007-sys?tab=repositories">Browse every repository ↗</a>
 
 </div>
 
@@ -103,17 +104,26 @@ These are selected projects from my repositories. Some are active experiments, s
 <img src="https://github-readme-stats.vercel.app/api?username=nishantekka2007-sys&show_icons=true&hide_border=true&bg_color=fffdf8&title_color=526b5d&text_color=68736b&icon_color=c58b68&include_all_commits=true" height="165" alt="GitHub statistics" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishantekka2007-sys&layout=compact&hide_border=true&bg_color=fffdf8&title_color=526b5d&text_color=68736b" height="165" alt="Most used languages" />
 
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=nishantekka2007-sys&theme=default_repocard&hide_border=true" width="70%" alt="GitHub contribution streak" />
+
+<br/><br/>
+
+<em>Small commits, steady progress. My live contribution calendar is just below this introduction on my GitHub profile.</em>
+
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=nishantekka2007-sys&theme=default_repocard&hide_border=false" width="70%" alt="GitHub contribution streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nishantekka2007-sys&bg_color=fffdf8&color=68736b&line=8ca58e&point=c58b68&area=true&area_color=dce7dc&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+<a href="https://github.com/nishantekka2007-sys?tab=overview">Explore my contribution history ↗</a>
 
 </div>
 
-### A few GitHub milestones
+### Milestones & community
+
+<details>
+<summary><strong>Show GitHub milestones and community stats</strong></summary>
+
+<br/>
 
 <div align="center">
 
@@ -128,6 +138,7 @@ These are selected projects from my repositories. Some are active experiments, s
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" alt="Random developer quote" />
 
 </div>
+</details>
 
 ---
 
