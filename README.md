@@ -1,25 +1,38 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/main/assets/profile-banner.svg" width="100%" alt="Nishant Ekka — a personal space on the internet" />
+<table>
+<tr>
+<td width="68%" valign="middle">
 
-<br/>
+<p><sub>COMPUTER SCIENCE · AI & MACHINE LEARNING · INDIA</sub></p>
+
+# Nishant Ekka
+
+**Learning by building. Exploring ideas. Making useful things.**
+
+I’m a CSE student interested in AI, software, creative technology and the craft of building thoughtful digital experiences.
+
+<p><a href="https://nishant-particle-portrait.vercel.app"><strong>↗ Explore my interactive portrait</strong></a></p>
 
 <a href="https://www.linkedin.com/in/nishant-ekka-375220429/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7895A5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:nishantekka2007@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-BB8C70?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://nishant-portfolio-git-main-nishantekka2007-6282.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-84977F?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/nishantekka2007-sys?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-9B8C9F?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 
-<br/><br/>
+</td>
+<td width="32%" align="center" valign="middle">
+<a href="https://nishant-particle-portrait.vercel.app">
+<img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/main/assets/portrait.webp" width="260" alt="Transparent portrait of Nishant Ekka" />
+</a>
+</td>
+</tr>
+</table>
 
-<em>Learning by building · Curious by nature · Always a work in progress</em>
+<em>Curious by nature · Always experimenting · A work in progress</em>
 
 </div>
 
 ---
-
-## Interactive portrait
-
-Explore the [interactive particle portrait](https://nishant-particle-portrait.vercel.app) — a transparent portrait rendered as responsive particles. Move your pointer across it to disperse and reform the image.
 
 ## Hello, I'm Nishant
 
