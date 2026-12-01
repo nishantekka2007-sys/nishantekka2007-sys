@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none">
+  <defs>
+    <linearGradient id="wash" x1="70" y1="20" x2="1110" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F0E5"/><stop offset=".52" stop-color="#EEF1E8"/><stop offset="1" stop-color="#F7EDE2"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="110" y1="250" x2="1080" y2="70" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B78B70"/><stop offset=".48" stop-color="#8FA58F"/><stop offset="1" stop-color="#C6A17E"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#D3A987" stop-opacity=".34"/><stop offset="1" stop-color="#D3A987" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <rect width="1200" height="330" rx="22" fill="url(#wash)"/>
+  <circle cx="915" cy="145" r="145" fill="url(#glow)"/>
+  <path d="M0 260 C180 210 250 290 420 230 S710 180 860 215 S1080 270 1200 195" stroke="#D8DED1" stroke-width="1.2" fill="none"/>
+  <path d="M0 282 C170 232 285 310 450 250 S735 204 885 238 S1080 290 1200 220" stroke="#E4D8CB" stroke-width="1" fill="none"/>
+  <path d="M70 236 C210 206 270 125 410 156 S620 260 760 176 S970 65 1130 104" stroke="url(#trail)" stroke-width="2.2" stroke-linecap="round" fill="none" stroke-dasharray="5 10" opacity=".65"/>
+  <path d="M70 236 C210 206 270 125 410 156 S620 260 760 176 S970 65 1130 104" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" fill="none" stroke-dasharray="2 18" opacity=".9">
+    <animate attributeName="stroke-dashoffset" from="0" to="-160" dur="12s" repeatCount="indefinite"/>
+  </path>
+  <g opacity=".9">
+    <circle cx="180" cy="210" r="22" fill="#C58B68" opacity=".10"/>
+    <circle cx="180" cy="210" r="5" fill="#B8896D"><animate attributeName="r" values="4;7;4" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="410" cy="156" r="19" fill="#8FA58F" opacity=".12"/>
+    <circle cx="410" cy="156" r="4.5" fill="#829B83"><animate attributeName="r" values="4;6.5;4" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="176" r="25" fill="#C58B68" opacity=".10"/>
+    <circle cx="760" cy="176" r="5" fill="#B8896D"><animate attributeName="r" values="4;7;4" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1010" cy="87" r="20" fill="#8FA58F" opacity=".12"/>
+    <circle cx="1010" cy="87" r="4.5" fill="#829B83"><animate attributeName="r" values="4;6.5;4" dur="4.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#A9B9A5">
+    <circle cx="300" cy="65" r="2.4"><animate attributeName="opacity" values=".25;1;.25" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="565" cy="70" r="2"><animate attributeName="opacity" values="1;.2;1" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="680" cy="282" r="2.5"><animate attributeName="opacity" values=".2;.9;.2" dur="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="240" r="2"><animate attributeName="opacity" values="1;.25;1" dur="4.5s" repeatCount="indefinite"/></circle>
+  </g>
+  <g>
+    <circle r="8" fill="#C58B68" opacity=".16" filter="url(#soft)"><animateMotion dur="11s" repeatCount="indefinite" path="M70 236 C210 206 270 125 410 156 S620 260 760 176 S970 65 1130 104"/></circle>
+    <circle r="3.5" fill="#A9785D"><animateMotion dur="11s" repeatCount="indefinite" path="M70 236 C210 206 270 125 410 156 S620 260 760 176 S970 65 1130 104"/></circle>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#526B5D">
+    <text x="66" y="76" font-size="13" letter-spacing="3.2" opacity=".72">A WORK IN MOTION</text>
+    <text x="66" y="112" font-size="27">Curiosity, measured in small steps.</text>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#68736B" font-size="11" letter-spacing="1.6">
+    <text x="66" y="300">BUILD</text><text x="410" y="300">LEARN</text><text x="760" y="300">REFINE</text><text x="1060" y="300">REPEAT</text>
+  </g>
+  <path d="M66 278H1135" stroke="#C9D2C5" stroke-width="1"/>
+  <circle cx="66" cy="278" r="3" fill="#B8896D"/><circle cx="410" cy="278" r="3" fill="#8FA58F"/><circle cx="760" cy="278" r="3" fill="#B8896D"/><circle cx="1135" cy="278" r="3" fill="#8FA58F"/>
+</svg>
