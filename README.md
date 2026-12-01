@@ -2,11 +2,11 @@
 
 # Nishant Ekka
 
-**Computer Science & Engineering · AI & Machine Learning**
+**Computer Science & Engineering · Artificial Intelligence & Machine Learning**
 
-Building, experimenting, and learning through real projects.
+I build, experiment, and learn by turning ideas into real projects.
 
-[Portfolio](https://nishant-particle-portrait.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nishant-ekka-375220429/) · [Email](mailto:nishantekka2007@gmail.com) · [Repositories](https://github.com/nishantekka2007-sys?tab=repositories)
+[Portfolio](https://nishant-portfolio-git-main-nishantekka2007-6282.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nishant-ekka-375220429/) · [Email](mailto:nishantekka2007@gmail.com) · [All repositories](https://github.com/nishantekka2007-sys?tab=repositories)
 
 *Curious by nature · Always learning · Always building*
 
@@ -14,54 +14,95 @@ Building, experimenting, and learning through real projects.
 
 ---
 
-## Hello, I'm Nishant
+## About
 
-I'm a Computer Science and Engineering student at **Newton School of Technology**, specializing in **Artificial Intelligence and Machine Learning**.
+I'm a Computer Science and Engineering student at **Newton School of Technology**, specializing in **AI & Machine Learning**.
 
-I enjoy learning how technology works by taking ideas apart, experimenting, and building things myself. My interests include software development, AI, cybersecurity, robotics, and creative technology. Outside code, I enjoy photography, football, and basketball.
+I enjoy exploring how technology works by building things myself. My interests include software development, AI, cybersecurity, robotics, and creative technology. Outside coding, I enjoy photography, football, and basketball.
 
-- Currently learning, experimenting, and improving through hands-on projects
-- Interested in practical AI, web development, backend systems, and cybersecurity
-- Enjoy collaborating, contributing to open source, and documenting what I learn
-- I believe a project can be valuable even while it is unfinished
+| Currently exploring | What I enjoy |
+|:--|:--|
+| AI, web development & backend systems | Building practical projects |
+| Cybersecurity & robotics | Learning from open source |
+| Better engineering habits | Photography, football & basketball |
 
 ---
 
-## Selected work
+## Featured projects
 
-A few things I'm building, exploring, and learning from.
+A selection of projects I'm building, exploring, and learning from.
 
-| / | Project | A small note | Stage |
-|:--:|:--|:--|:--|
-| 01 | [NOVA](https://github.com/nishantekka2007-sys/Nova) | A personal AI workspace exploring chat, memory, voice, and configurable AI connections | **Ongoing** |
-| 02 | [PHOTON](https://github.com/nishantekka2007-sys/PHOTON) | A visual workspace for exploring and organizing photos and videos | **In development** |
-| 03 | [DAYVERSE](https://github.com/nishantekka2007-sys/dayverse) | An evolving interactive universe with playful worlds and creative tools | **Evolving** |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [NOVA](https://github.com/nishantekka2007-sys/Nova)
+A personal AI workspace exploring chat, memory, voice, and configurable AI connections.
+
+**Status:** Ongoing
+
+</td>
+<td width="50%" valign="top">
+
+### [PHOTON](https://github.com/nishantekka2007-sys/PHOTON)
+A visual workspace for exploring and organizing photos and videos.
+
+**Status:** In development
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [DAYVERSE](https://github.com/nishantekka2007-sys/dayverse)
+An evolving interactive universe with playful worlds and creative tools.
+
+**Status:** Evolving
+
+</td>
+<td width="50%" valign="top">
+
+### [MONOLITH](https://github.com/nishantekka2007-sys/MONOLITH)
+A browser-based LLM playground where visitors connect their own Groq API key.
+
+**Status:** Experiment
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [MiniGit](https://github.com/nishantekka2007-sys/minigit)
+Rebuilding parts of Git in Python to understand objects, trees, commits, and staging.
+
+**Status:** Learning / open source
+
+</td>
+<td width="50%" valign="top">
+
+### [VoiceKhata](https://github.com/nishantekka2007-sys/voicekhata-hackday)
+A voice-first ledger concept for small vendors, built as a hackathon prototype.
+
+**Status:** Hackathon project
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><strong>Explore all projects & experiments</strong> · 6 more</summary>
+<summary><strong>More projects & experiments</strong></summary>
 
-<br/>
-
-| Project | What I'm exploring | Stage |
-|:--|:--|:--|
-| [MONOLITH](https://github.com/nishantekka2007-sys/MONOLITH) | A browser-based LLM playground where visitors connect their own Groq API key | **Experiment** |
-| [MiniGit](https://github.com/nishantekka2007-sys/minigit) | Rebuilding parts of Git in Python to understand objects, trees, commits, and staging | **Learning / open source** |
-| [VoiceKhata](https://github.com/nishantekka2007-sys/voicekhata-hackday) | A voice-first ledger concept for small vendors; the demo stores data in the browser | **Hackathon project** |
-| [LLM Pipeline Explorer](https://github.com/nishantekka2007-sys/LLM-AI) | An educational demo for tokenization and simple vector visualizations | **Learning project** |
-| [Campus Knowledge Hub](https://github.com/nishantekka2007-sys/campus-knowledge-hub) | A resource hub with search, bookmarks, FastAPI, and SQLite | **Project / experiment** |
-| [Portfolio](https://github.com/nishantekka2007-sys/PORTFOLIO) | My academic and software engineering portfolio | **Portfolio** |
+| Project | What I'm exploring |
+|:--|:--|
+| [LLM Pipeline Explorer](https://github.com/nishantekka2007-sys/LLM-AI) | An educational demo for tokenization and simple vector visualizations |
+| [Campus Knowledge Hub](https://github.com/nishantekka2007-sys/campus-knowledge-hub) | A resource hub with search, bookmarks, FastAPI, and SQLite |
+| [Portfolio](https://github.com/nishantekka2007-sys/PORTFOLIO) | My academic and software engineering portfolio |
 
 </details>
 
-<div align="center">
-
-<a href="https://github.com/nishantekka2007-sys?tab=repositories">Browse every repository ↗</a>
-
-</div>
-
 ---
 
-## Tools I work with
+## Tech stack
 
 **Languages**
 
@@ -73,7 +114,7 @@ A few things I'm building, exploring, and learning from.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Web, backend & data**
+**Frameworks, backend & data**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=222222)
 ![Next.js](https://img.shields.io/badge/Next.js-555555?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -87,7 +128,6 @@ A few things I'm building, exploring, and learning from.
 ![GitHub](https://img.shields.io/badge/GitHub-444444?style=flat-square&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=333333)
 ![Vercel](https://img.shields.io/badge/Vercel-555555?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=222222)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
@@ -98,36 +138,20 @@ A few things I'm building, exploring, and learning from.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=nishantekka2007-sys&theme=default_repocard&hide_border=true" width="70%" alt="GitHub contribution streak" />
-
-<br/><br/>
-
-<em>My contribution calendar lives on this profile — every square marks a little part of the journey.</em>
+<img src="https://streak-stats.demolab.com/?user=nishantekka2007-sys&theme=default&hide_border=true" width="70%" alt="GitHub contribution streak" />
 
 <br/>
 
-<a href="https://github.com/nishantekka2007-sys?tab=overview">Explore my contribution history ↗</a>
+[View contribution history](https://github.com/nishantekka2007-sys?tab=overview) · [Explore repositories](https://github.com/nishantekka2007-sys?tab=repositories)
 
 </div>
 
-### Milestones & community
-
 <details>
-<summary><strong>Show GitHub milestones and community stats</strong></summary>
-
-<br/>
+<summary><strong>Milestones & community</strong></summary>
 
 <div align="center">
 
 <img src="https://github-profile-trophy.vercel.app/?username=nishantekka2007-sys&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies" />
-
-<br/><br/>
-
-<img src="https://github-contributor-stats.vercel.app/api?username=nishantekka2007-sys&limit=5&theme=default&combine_all_yearly_contributions=true" width="80%" alt="Top contributed repositories" />
-
-<br/><br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" alt="Random developer quote" />
 
 </div>
 </details>
@@ -138,28 +162,18 @@ A few things I'm building, exploring, and learning from.
 
 I use open source to learn from real codebases, practice collaboration, and improve my engineering habits.
 
-- [My public pull requests](https://github.com/pulls?q=is%3Apr+author%3Anishantekka2007-sys)
-- [My repositories](https://github.com/nishantekka2007-sys?tab=repositories)
+- [Public pull requests](https://github.com/pulls?q=is%3Apr+author%3Anishantekka2007-sys)
+- [Repositories](https://github.com/nishantekka2007-sys?tab=repositories)
 - [GitHub achievements](https://github.com/nishantekka2007-sys?tab=achievements)
 
----
-
-## The contribution garden
-
-Every square is a little reminder to keep learning and showing up. 🌱
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake showing the GitHub contribution graph" width="100%" />
-</div>
+## Contribution garden
 
 <div align="center">
 
-<br/>
-
-<em>Made with curiosity, patience, and a lot of small steps.</em>
+<img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake showing the GitHub contribution graph" width="100%" />
 
 <br/>
 
-**Nishant Ekka**
+*Made with curiosity, patience, and a lot of small steps.*
 
 </div>
