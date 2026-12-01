@@ -1,47 +1,42 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f4f1eb">
-<meta name="description" content="Nishant Ekka — developer, builder and curious mind. An interactive particle portrait.">
-<title>Nishant Ekka — Selected presence</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8fa"><meta name="description" content="Nishant Ekka — Computer Science student, builder and curious mind.">
+<title>Nishant Ekka — Developer & Builder</title>
 <style>
-:root{--paper:#f4f1eb;--ink:#20221f;--muted:#777970;--line:rgba(32,34,31,.15);--accent:#a64f37;--serif:Georgia,"Times New Roman",serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
-a{color:inherit;text-decoration:none}.page{max-width:1440px;margin:auto;padding:26px clamp(20px,5vw,76px) 32px}
-.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px;font-size:11px;letter-spacing:.14em;text-transform:uppercase}.mark{font-family:var(--serif);font-size:19px;letter-spacing:-.04em;text-transform:none}.top-right{display:flex;gap:28px;color:var(--muted)}
-.hero{min-height:calc(100svh - 88px);display:grid;grid-template-columns:minmax(280px,.9fr) minmax(420px,1.1fr);align-items:center;gap:4vw;padding:38px 0 26px;position:relative}
-.kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 26px}.intro h1{font:clamp(64px,9.4vw,142px)/.84 var(--serif);font-weight:400;letter-spacing:-.075em;margin:0 0 34px}.intro h1 span{display:block;font-style:italic;margin-left:.55em}.intro-copy{max-width:360px;font-size:14px;line-height:1.8;color:#666960}.meta{display:flex;gap:28px;margin-top:44px;padding-top:18px;border-top:1px solid var(--line);max-width:380px}.meta div{display:grid;gap:7px}.meta b{font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:500}.meta small{font-size:11px;color:var(--muted)}
-.portrait-stage{position:relative;min-height:min(70vh,690px);display:grid;place-items:center;isolation:isolate}
-.portrait-stage:before{content:"";position:absolute;width:min(82%,520px);aspect-ratio:1;border:1px solid var(--line);border-radius:50%;z-index:-1;opacity:.7}
-.portrait-stage:after{content:"";position:absolute;width:min(68%,430px);aspect-ratio:1;border:1px solid var(--line);border-radius:50%;z-index:-1;opacity:.5;transform:rotate(23deg) scaleY(.74)}
-#portrait{width:min(100%,600px);height:min(70vh,690px);display:block;overflow:visible;touch-action:pan-y}
-#portrait img{display:none}.hint{position:absolute;bottom:4%;right:3%;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.index-note{position:absolute;top:8%;right:2%;font:italic 14px var(--serif);color:var(--muted);transform:rotate(7deg)}
-.bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:18px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.bottom a{color:var(--ink);border-bottom:1px solid var(--accent);padding-bottom:4px}
-@media(max-width:850px){.hero{grid-template-columns:1fr;gap:0;padding-top:60px}.intro{position:relative;z-index:2}.intro h1{font-size:clamp(68px,17vw,112px)}.intro-copy{max-width:320px}.meta{margin-top:26px}.portrait-stage{min-height:480px;margin-top:-24px}#portrait{height:520px}.hint{bottom:2%}.index-note{top:2%}}
-@media(max-width:480px){.page{padding:18px 18px 24px}.top-right{gap:14px}.top{font-size:9px}.mark{font-size:17px}.portrait-stage{min-height:390px}#portrait{height:420px}.bottom{font-size:8px;letter-spacing:.08em}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<main class="page">
-<header class="top"><a class="mark" href="https://github.com/nishantekka2007-sys">NE.</a><div class="top-right"><span>Independent developer</span><a href="https://github.com/nishantekka2007-sys">GitHub ↗</a></div></header>
-<section class="hero">
-<div class="intro"><p class="kicker">A little bit of everything · 2026</p><h1>Nishant<span>Ekka.</span></h1><p class="intro-copy">I build things at the intersection of code, curiosity and imagination. Interested in thoughtful interfaces, useful technology and the details that make a product feel alive.</p><div class="meta"><div><b>Currently</b><small>Learning by building</small></div><div><b>Focus</b><small>AI · Web · Experiments</small></div></div></div>
-<div class="portrait-stage"><span class="index-note">A study in pixels & presence</span><canvas id="portrait" aria-label="Interactive particle portrait. Move your pointer or touch the portrait to disperse and reform the particles."></canvas><span class="hint">Move to interact ↗</span></div>
-</section>
-<footer class="bottom"><span>Made with intent, not templates.</span><a href="https://github.com/nishantekka2007-sys">Explore my work ↗</a><span>India · 2026</span></footer>
-</main>
-<script>
-(()=>{const canvas=document.getElementById('portrait'),ctx=canvas.getContext('2d',{alpha:true}),img=new Image();img.src='assets/portrait.webp';let particles=[],w=0,h=0,dpr=1,pointer={x:-9999,y:-9999,active:false},raf=0,ready=false;
-const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function resize(){const r=canvas.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,2);w=r.width;h=r.height;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);if(ready)seed();draw()}
-function seed(){const off=document.createElement('canvas'),o=off.getContext('2d',{willReadFrequently:true});const scale=Math.min((w*.88)/img.width,(h*.92)/img.height);const iw=img.width*scale,ih=img.height*scale;off.width=img.width;off.height=img.height;o.drawImage(img,0,0);const data=o.getImageData(0,0,img.width,img.height).data;particles=[];const step=2;for(let y=0;y<img.height;y+=step)for(let x=0;x<img.width;x+=step){const i=(y*img.width+x)*4,a=data[i+3];if(a<80)continue;const px=(w-iw)/2+x*scale,py=(h-ih)/2+y*scale;particles.push({x:px,y:py,ox:px,oy:py,vx:0,vy:0,r:Math.random()*.65+.65,c:'rgba('+data[i]+','+data[i+1]+','+data[i+2]+','+(a/255*.94)+')'})}}
-function draw(){ctx.clearRect(0,0,w,h);if(!ready){ctx.fillStyle='rgba(32,34,31,.42)';ctx.font='11px Arial';ctx.textAlign='center';ctx.fillText('Portrait loading…',w/2,h/2);return}for(const p of particles){if(!reduced){const dx=p.x-pointer.x,dy=p.y-pointer.y,dist=Math.hypot(dx,dy),radius=105;if(pointer.active&&dist<radius){const force=(1-dist/radius)*2.8;p.vx+=(dx/(dist||1))*force;p.vy+=(dy/(dist||1))*force}p.vx+=(p.ox-p.x)*.035;p.vy+=(p.oy-p.y)*.035;p.vx*=.84;p.vy*=.84;p.x+=p.vx;p.y+=p.vy}ctx.fillStyle=p.c;ctx.fillRect(p.x,p.y,p.r,p.r)}}function tick(){draw();if(!reduced)raf=requestAnimationFrame(tick)}
-function move(e){const r=canvas.getBoundingClientRect();pointer.x=e.clientX-r.left;pointer.y=e.clientY-r.top;pointer.active=true;if(reduced)draw()}function leave(){pointer.active=false}
-img.onload=()=>{ready=true;resize();cancelAnimationFrame(raf);tick()};img.onerror=()=>{ctx.clearRect(0,0,w,h);ctx.fillStyle='#a64f37';ctx.textAlign='center';ctx.font='12px Arial';ctx.fillText('Portrait asset unavailable',w/2,h/2)};canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerleave',leave);canvas.addEventListener('pointerdown',move);window.addEventListener('resize',resize);resize();
-})();
-</script>
-</body></html>
+:root{--bg:#f7f8fa;--surface:#fff;--ink:#17202b;--muted:#697586;--line:#e7ebf0;--blue:#315ee7;--green:#23836a;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-weight:750;letter-spacing:-.06em;font-size:22px}.brand span{color:var(--blue)}
+nav{display:flex;gap:26px;color:var(--muted);font-size:13px}nav a:hover,.link:hover{color:var(--blue)}
+.hero{padding:78px 0 48px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+.eyebrow{display:flex;align-items:center;gap:9px;color:var(--green);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:#35a984;box-shadow:0 0 0 4px #e2f3ed}
+h1{font-size:clamp(44px,7vw,76px);line-height:1.02;letter-spacing:-.075em;margin:22px 0 18px;font-weight:750}
+.lead{max-width:650px;color:var(--muted);font-size:17px;line-height:1.8;margin:0}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border-radius:10px;border:1px solid var(--line);font-size:13px;font-weight:650;background:var(--surface)}.btn.primary{background:var(--ink);border-color:var(--ink);color:white}.btn:hover{transform:translateY(-2px);transition:.2s}
+.status{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:16px 18px;min-width:190px}.status small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.1em}.status strong{display:block;margin-top:5px;font-size:14px}
+.section{padding:34px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:17px}.section-head h2{font-size:20px;letter-spacing:-.04em;margin:0}.section-head p{color:var(--muted);font-size:12px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;min-height:190px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-4px);border-color:#c7d2fe}.card-top{display:flex;justify-content:space-between;align-items:center}.number{font-size:11px;color:#9aa3af;letter-spacing:.1em}.tag{font-size:10px;color:var(--green);background:#eaf6f1;padding:5px 8px;border-radius:20px;font-weight:700}.card h3{font-size:18px;letter-spacing:-.04em;margin:20px 0 7px}.card p{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 18px}.card .link{margin-top:auto;font-size:12px;font-weight:700;color:var(--blue)}
+.columns{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:23px}.panel h3{font-size:16px;margin:0 0 16px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{padding:8px 11px;border:1px solid var(--line);border-radius:9px;color:#4b5665;font-size:12px;background:#fff}
+.timeline{display:grid;gap:15px}.item{display:flex;gap:12px}.item i{width:8px;height:8px;border-radius:50%;background:var(--blue);margin-top:7px;flex:none}.item b{font-size:13px}.item small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+footer{margin-top:42px;border-top:1px solid var(--line);padding:24px 0 34px;display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
+@media(max-width:760px){nav{gap:13px}.hero{grid-template-columns:1fr;padding-top:55px}.status{width:max-content}.grid{grid-template-columns:1fr 1fr}.columns{grid-template-columns:1fr}}
+@media(max-width:520px){.wrap{width:calc(100% - 30px)}header{height:66px}nav a:nth-child(2){display:none}.hero{padding-top:44px}.lead{font-size:15px}.grid{grid-template-columns:1fr}.card{min-height:165px}.section-head p{display:none}footer{gap:10px;flex-wrap:wrap}}
+</style></head>
+<body><div class="wrap">
+<header><a class="brand" href="#">NE<span>.</span></a><nav><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero" id="about"><div><div class="eyebrow"><span class="dot"></span> Available for learning & collaboration</div><h1>Hi, I'm Nishant.<br> I build things.</h1><p class="lead">Computer Science student focused on AI & Machine Learning. I enjoy turning ideas into useful projects, exploring how technology works, and learning by building.</p><div class="hero-actions"><a class="btn primary" href="#work">Explore my work ↗</a><a class="btn" href="https://github.com/nishantekka2007-sys">GitHub profile ↗</a><a class="btn" href="mailto:nishantekka2007@gmail.com">Get in touch</a></div></div><aside class="status"><small>Currently</small><strong>Building · Learning · Exploring</strong></aside></section>
+<section class="section" id="work"><div class="section-head"><h2>Selected projects</h2><p>A few things from my workbench</p></div><div class="grid">
+<a class="card" href="https://github.com/nishantekka2007-sys/Nova"><div class="card-top"><span class="number">01 / AI</span><span class="tag">Ongoing</span></div><h3>NOVA</h3><p>A personal AI workspace exploring chat, memory, voice and configurable AI connections.</p><span class="link">View project ↗</span></a>
+<a class="card" href="https://github.com/nishantekka2007-sys/PHOTON"><div class="card-top"><span class="number">02 / CREATIVE TECH</span><span class="tag">In development</span></div><h3>PHOTON</h3><p>A visual workspace concept for exploring and organizing photos and videos.</p><span class="link">View project ↗</span></a>
+<a class="card" href="https://github.com/nishantekka2007-sys/dayverse"><div class="card-top"><span class="number">03 / WEB</span><span class="tag">Evolving</span></div><h3>DAYVERSE</h3><p>An interactive digital space built around exploration and personal progression.</p><span class="link">View project ↗</span></a>
+<a class="card" href="https://github.com/nishantekka2007-sys/MONOLITH"><div class="card-top"><span class="number">04 / EXPERIMENT</span><span class="tag">Experiment</span></div><h3>MONOLITH</h3><p>A browser-based LLM playground for trying ideas and model workflows.</p><span class="link">View project ↗</span></a>
+<a class="card" href="https://github.com/nishantekka2007-sys/minigit"><div class="card-top"><span class="number">05 / PYTHON</span><span class="tag">Learning</span></div><h3>MiniGit</h3><p>A small implementation of Git concepts to understand version control under the hood.</p><span class="link">View project ↗</span></a>
+<a class="card" href="https://github.com/nishantekka2007-sys/voicekhata-hackday"><div class="card-top"><span class="number">06 / HACKATHON</span><span class="tag">Prototype</span></div><h3>VoiceKhata</h3><p>A voice-first digital ledger concept designed for small vendors.</p><span class="link">View project ↗</span></a>
+</div></section>
+<section class="section columns" id="skills"><div class="panel"><h3>Tools & technologies</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">HTML & CSS</span><span class="chip">JavaScript</span><span class="chip">Git & GitHub</span><span class="chip">FastAPI</span><span class="chip">AI / ML</span><span class="chip">SQLite</span><span class="chip">Figma</span><span class="chip">Photography</span></div></div><div class="panel"><h3>A little about me</h3><div class="timeline"><div class="item"><i></i><div><b>Computer Science & Engineering</b><small>Newton School of Technology · AI & ML</small></div></div><div class="item"><i></i><div><b>Interested in</b><small>AI, cybersecurity, robotics and creative technology</small></div></div><div class="item"><i></i><div><b>Outside the screen</b><small>Football, basketball, photography and video editing</small></div></div></div></div></section>
+<section class="section" id="contact"><div class="panel"><div class="section-head"><h2>Let's connect.</h2><p>Ideas, collaboration or just saying hello.</p></div><div class="hero-actions"><a class="btn primary" href="mailto:nishantekka2007@gmail.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/nishant-ekka-375220429/">LinkedIn ↗</a><a class="btn" href="https://github.com/nishantekka2007-sys">GitHub ↗</a></div></div></section>
+</main><footer><span>© 2026 Nishant Ekka</span><span>Made with curiosity and care.</span></footer></div></body></html>
