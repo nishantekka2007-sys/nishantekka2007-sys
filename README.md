@@ -105,7 +105,27 @@ These are selected projects from my repositories. Some are active experiments, s
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=nishantekka2007-sys&background=fffdf8&ring=8ca58e&fire=c58b68&currStreakLabel=526b5d&sideLabels=778477&currStreakNum=526b5d&sideNums=526b5d&dates=a6a99e&hide_border=true" width="70%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com/?user=nishantekka2007-sys&theme=default_repocard&hide_border=false" width="70%" alt="GitHub contribution streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nishantekka2007-sys&bg_color=fffdf8&color=68736b&line=8ca58e&point=c58b68&area=true&area_color=dce7dc&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+
+</div>
+
+### A few GitHub milestones
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=nishantekka2007-sys&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies" />
+
+<br/><br/>
+
+<img src="https://github-contributor-stats.vercel.app/api?username=nishantekka2007-sys&limit=5&theme=default&combine_all_yearly_contributions=true" width="80%" alt="Top contributed repositories" />
+
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" alt="Random developer quote" />
 
 </div>
 
@@ -126,7 +146,7 @@ I use open source to learn from real codebases, practice collaboration, and impr
 Every square is a little reminder to keep learning and showing up. 🌱
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/output/github-contribution-grid-snake.svg" alt="Animated contribution snake showing the GitHub contribution graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake showing the GitHub contribution graph" width="100%" />
 </div>
 
 <div align="center">
