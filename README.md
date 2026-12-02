@@ -32,42 +32,52 @@ I enjoy exploring how technology works by building things myself. My interests i
 
 ## Featured projects
 
-A selection of projects I'm building, exploring, and learning from.
+A few things I've been building and learning through — from personal AI tools to experiments in developer tooling.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### [NOVA](https://github.com/nishantekka2007-sys/Nova)
-A personal AI workspace exploring chat, memory, voice, and configurable AI connections.
 
-**Status:** Ongoing
+A personal AI workspace exploring conversational AI, memory, voice interaction, and flexible model connections.
+
+<sub>**Status:** Ongoing · **Focus:** AI / Voice / Personal assistant</sub>
+
+[View repository →](https://github.com/nishantekka2007-sys/Nova)
 
 </td>
 <td width="50%" valign="top">
 
 ### [PHOTON](https://github.com/nishantekka2007-sys/PHOTON)
-A visual workspace for exploring and organizing photos and videos.
 
-**Status:** In development
+A visual photo and video workspace focused on immersive browsing, organizing media, and creating a more expressive way to explore memories.
+
+<sub>**Status:** In development · **Focus:** Web / Media / Interaction</sub>
+
+[View repository →](https://github.com/nishantekka2007-sys/PHOTON)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [DAYVERSE](https://github.com/nishantekka2007-sys/dayverse)
-An evolving interactive universe with playful worlds and creative tools.
+### DAYVERSE
 
-**Status:** Evolving
+An evolving creative concept exploring interactive digital spaces, playful experiences, and tools for discovery.
+
+<sub>**Status:** Concept / evolving</sub>
 
 </td>
 <td width="50%" valign="top">
 
 ### [MONOLITH](https://github.com/nishantekka2007-sys/MONOLITH)
-A browser-based LLM playground where visitors connect their own Groq API key.
 
-**Status:** Experiment
+A browser-based LLM playground for experimenting with language models using a visitor's own API key.
+
+<sub>**Status:** Experiment · **Focus:** LLMs / Developer tools</sub>
+
+[View repository →](https://github.com/nishantekka2007-sys/MONOLITH)
 
 </td>
 </tr>
@@ -75,17 +85,23 @@ A browser-based LLM playground where visitors connect their own Groq API key.
 <td width="50%" valign="top">
 
 ### [MiniGit](https://github.com/nishantekka2007-sys/minigit)
-Rebuilding parts of Git in Python to understand objects, trees, commits, and staging.
 
-**Status:** Learning / open source
+A from-the-ground-up learning project that recreates core Git concepts, including objects, trees, commits, and staging.
+
+<sub>**Status:** Learning project · **Focus:** Python / Git internals</sub>
+
+[View repository →](https://github.com/nishantekka2007-sys/minigit)
 
 </td>
 <td width="50%" valign="top">
 
 ### [VoiceKhata](https://github.com/nishantekka2007-sys/voicekhata-hackday)
-A voice-first ledger concept for small vendors, built as a hackathon prototype.
 
-**Status:** Hackathon project
+A voice-first digital ledger prototype designed around helping small vendors record and manage transactions.
+
+<sub>**Status:** Hackathon prototype · **Focus:** Voice / FastAPI / SQLite</sub>
+
+[View repository →](https://github.com/nishantekka2007-sys/voicekhata-hackday)
 
 </td>
 </tr>
@@ -94,14 +110,13 @@ A voice-first ledger concept for small vendors, built as a hackathon prototype.
 <details>
 <summary><strong>More projects & experiments</strong></summary>
 
-| Project | What I'm exploring |
+| Project | What it explores |
 |:--|:--|
-| [LLM Pipeline Explorer](https://github.com/nishantekka2007-sys/LLM-AI) | An educational demo for tokenization and simple vector visualizations |
-| [Campus Knowledge Hub](https://github.com/nishantekka2007-sys/campus-knowledge-hub) | A resource hub with search, bookmarks, FastAPI, and SQLite |
-| [Portfolio](https://github.com/nishantekka2007-sys/PORTFOLIO) | My academic and software engineering portfolio |
+| [LLM Pipeline Explorer](https://github.com/nishantekka2007-sys/LLM-AI) | An educational playground for understanding LLM pipelines and visualizing core concepts |
+| [Campus Knowledge Hub](https://github.com/nishantekka2007-sys/campus-knowledge-hub) | A campus resource hub with search and bookmarks, built around FastAPI and SQLite |
+| [Portfolio](https://github.com/nishantekka2007-sys/PORTFOLIO) | My academic and software development portfolio |
 
 </details>
-
 ---
 
 ## Tech stack
