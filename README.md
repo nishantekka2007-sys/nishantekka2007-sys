@@ -1,12 +1,17 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/main/assets/profile-banner.webp" width="100%" alt="Nishant Ekka — Computer Science and AI & Machine Learning" />
+<img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/main/assets/profile-banner.webp" width="100%" alt="Nishant Ekka — Computer Science and AI & Machine Learning, pixel-art sunset coding landscape" />
 
 <p><strong>I build, experiment, and learn by turning ideas into real projects.</strong></p>
 
-[Portfolio](https://nishant-portfolio-git-main-nishantekka2007-6282.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nishant-ekka-375220429/) · [Email](mailto:nishantekka2007@gmail.com) · [All repositories](https://github.com/nishantekka2007-sys?tab=repositories)
+<p>
+  <a href="https://nishant-portfolio-git-main-nishantekka2007-6282.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/nishant-ekka-375220429/">LinkedIn</a> ·
+  <a href="mailto:nishantekka2007@gmail.com">Email</a> ·
+  <a href="https://github.com/nishantekka2007-sys?tab=repositories">All repositories</a>
+</p>
 
-<em>Curious by nature · Always learning · Always building</em>
+<em>Curious by nature · Always learning · Always building.</em>
 
 </div>
 ---
