@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/main/assets/profile-banner.svg" width="100%" alt="Nishant Ekka — Computer Science and AI & Machine Learning" />
+<img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/main/assets/profile-banner.webp" width="100%" alt="Nishant Ekka — Computer Science and AI & Machine Learning" />
 
 <p><strong>I build, experiment, and learn by turning ideas into real projects.</strong></p>
 
