@@ -1,28 +1,12 @@
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="100%">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:edf1e8,50:f4eee6,100:e8edf2&height=190&section=header&text=Nishant%20Ekka&fontSize=54&fontColor=30372f&fontAlignY=43&desc=Computer%20Science%20%7C%20AI%20%26%20Machine%20Learning&descAlignY=68&descSize=15&descColor=697366" width="100%" alt="Nishant Ekka — Computer Science and AI & Machine Learning" />
+<img src="https://raw.githubusercontent.com/nishantekka2007-sys/nishantekka2007-sys/main/assets/profile-banner.svg" width="100%" alt="Nishant Ekka — Computer Science and AI & Machine Learning" />
 
 <p><strong>I build, experiment, and learn by turning ideas into real projects.</strong></p>
 
-<p>
-<a href="https://nishant-portfolio-git-main-nishantekka2007-6282.vercel.app/">Portfolio</a>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/nishant-ekka-375220429/">LinkedIn</a>
-&nbsp; · &nbsp;
-<a href="mailto:nishantekka2007@gmail.com">Email</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/nishantekka2007-sys?tab=repositories">All repositories</a>
-</p>
+[Portfolio](https://nishant-portfolio-git-main-nishantekka2007-6282.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nishant-ekka-375220429/) · [Email](mailto:nishantekka2007@gmail.com) · [All repositories](https://github.com/nishantekka2007-sys?tab=repositories)
 
-<sub>CURIOUS BY NATURE&nbsp; · &nbsp;ALWAYS LEARNING&nbsp; · &nbsp;ALWAYS BUILDING</sub>
-
-</td>
-</tr>
-</table>
+<em>Curious by nature · Always learning · Always building</em>
 
 </div>
 ---

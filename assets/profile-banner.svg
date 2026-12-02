@@ -1,33 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
-<rect width="1200" height="360" rx="18" fill="#F7F4EC"/>
-<path d="M0 0H1200V12H0Z" fill="#7E927D"/>
-<path d="M0 347H1200V360H0Z" fill="#D9C8B5"/>
-<!-- editorial side note -->
-<g font-family="Arial, Helvetica, sans-serif" fill="#71816F">
- <text x="66" y="62" font-size="12" letter-spacing="3.5">PERSONAL PROFILE / 2026</text>
- <text x="1135" y="62" font-size="11" letter-spacing="2" text-anchor="end">INDIA · BUILDING IN PUBLIC</text>
-</g>
-<!-- oversized type -->
-<g font-family="Georgia, 'Times New Roman', serif" fill="#34463B">
- <text x="60" y="174" font-size="91" letter-spacing="-4">Nishant Ekka</text>
-</g>
-<path d="M66 204H520" stroke="#B98262" stroke-width="3"/>
-<g font-family="Arial, Helvetica, sans-serif" fill="#596B5B">
- <text x="66" y="247" font-size="20">Computer Science  /  AI &amp; Machine Learning</text>
- <text x="66" y="278" font-size="15" fill="#7B7B6E">Learning by making. Exploring ideas. Keeping the unfinished work visible.</text>
-</g>
-<!-- restrained hand-drawn motif: offset frames and pencil-like marks -->
-<g transform="translate(870 178)" stroke-linecap="round" stroke-linejoin="round">
- <path d="M-55 -92L124 -92L124 78L-55 78Z" stroke="#A7B69F" stroke-width="1.4"/>
- <path d="M-43 -80L136 -80L136 90L-43 90Z" stroke="#C7A78B" stroke-width="1.2"/>
- <path d="M-10 -38C14 -58 41 -49 49 -23C58 7 36 29 11 23C-13 17 -25 -9 -10 -38Z" stroke="#A8795E" stroke-width="2" fill="#E9DED0"/>
- <path d="M-1 -27C9 -35 26 -29 28 -14C30 1 18 12 6 7" stroke="#A8795E" stroke-width="1.2"/>
- <path d="M-84 111L-32 97M-77 121L-25 107M80 -113L125 -127" stroke="#879982" stroke-width="1.4"/>
- <circle cx="106" cy="116" r="3" fill="#B98262" stroke="none"/>
- <circle cx="-91" cy="-110" r="2.5" fill="#879982" stroke="none"/>
-</g>
-<g font-family="Arial, Helvetica, sans-serif" fill="#8A806F" font-size="11" letter-spacing="2">
- <text x="66" y="324">CODE</text><text x="150" y="324">·</text><text x="172" y="324">PHOTOGRAPHY</text><text x="332" y="324">·</text><text x="354" y="324">EXPERIMENTS</text>
-</g>
-<text x="1135" y="324" text-anchor="end" fill="#8A806F" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic">still figuring it out, properly.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" fill="none">
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse"><stop stop-color="#F3F0E7"/><stop offset=".52" stop-color="#F8F5EF"/><stop offset="1" stop-color="#E9EEE6"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#D9C8B5" stop-opacity=".55"/><stop offset="1" stop-color="#D9C8B5" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="380" rx="22" fill="url(#paper)"/>
+<circle cx="1020" cy="120" r="230" fill="url(#glow)"/>
+<path d="M0 14H1200" stroke="#82927B" stroke-width="3"/>
+<path d="M62 72H1138" stroke="#D9D7CC"/>
+<g fill="#788573" font-family="Arial, sans-serif" font-size="12" letter-spacing="3"><text x="64" y="55">PERSONAL PROFILE</text><text x="1136" y="55" text-anchor="end">COMPUTER SCIENCE · INDIA</text></g>
+<g fill="#344238" font-family="Georgia, 'Times New Roman', serif"><text x="64" y="190" font-size="88" letter-spacing="-3">Nishant Ekka</text></g>
+<path d="M68 218H430" stroke="#B98262" stroke-width="3" stroke-linecap="round"/>
+<g fill="#596B5B" font-family="Arial, sans-serif"><text x="66" y="260" font-size="21">Computer Science &amp; Engineering</text><text x="66" y="291" font-size="16" fill="#7B7B70">Artificial Intelligence &amp; Machine Learning</text></g>
+<g stroke="#9AA891" stroke-width="1.2" opacity=".72" fill="none"><path d="M830 118C900 72 1014 79 1075 144C1137 210 1105 295 1027 316C949 338 865 289 852 220C846 188 859 154 887 133"/><path d="M867 112C938 59 1057 100 1090 176C1120 247 1062 306 987 303C912 300 866 244 880 182C889 145 923 121 959 116"/></g>
+<g fill="#B98262"><circle cx="1026" cy="116" r="4"/><circle cx="1110" cy="242" r="3"/><circle cx="865" cy="276" r="3"/></g>
+<g fill="#879681" opacity=".85"><circle cx="777" cy="107" r="2.5"/><circle cx="1144" cy="116" r="2"/><circle cx="806" cy="319" r="2"/></g>
+<path d="M64 337H1136" stroke="#D9D7CC"/>
+<g fill="#8A806F" font-family="Arial, sans-serif" font-size="10" letter-spacing="2"><text x="66" y="359">LEARNING BY BUILDING</text><text x="1136" y="359" text-anchor="end">ALWAYS CURIOUS · ALWAYS EXPLORING</text></g>
 </svg>
